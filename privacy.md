@@ -8,7 +8,7 @@ permalink: /privacy/
 
 Last updated: December 31, 2026
 
-Last Train is a game made by [your name or studio name] ("we").
+Last Train is a game made by Yodian Technologies ("we").
 
 **We do not collect any data.**
 - Last Train has no accounts, ads, analytics or tracking.
