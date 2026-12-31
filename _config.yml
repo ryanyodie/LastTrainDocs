@@ -1,0 +1,7 @@
+# The Last Train website: the support page and the privacy policy, for GitHub Pages.
+# Copy this folder's files to the top of a public repository and turn on Pages.
+title: Last Train
+description: Run a train through a freezing world. Support and privacy policy.
+theme: minima
+header_pages:
+  - privacy.md
